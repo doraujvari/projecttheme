@@ -119,6 +119,41 @@
   justify-content: center;
 }
 
+/*** Project Highlight ***/
+
+.project-highlight__image {
+
+ width: 100%;
+
+ aspect-ratio: 4 / 3;
+
+ object-fit: cover;
+
+ border-radius: 1rem;
+
+}
+.project-highlight__summary{
+
+ margin-bottom: 0.5rem;
+
+ color: var(--theme-color-primary);
+
+ font-size: 0.875rem;
+
+ font-weight: 700;
+
+ letter-spacing: 0.08em;
+
+ text-transform: uppercase;
+
+}
+
+.project-highlight__text {
+
+ margin-bottom: 1.5rem;
+
+}
+
 @media (max-width: 991.98px) {
   .projecttheme-landing-page {
     padding: 2rem 1.5rem;
