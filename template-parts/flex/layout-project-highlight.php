@@ -10,7 +10,7 @@ $summary  = get_sub_field('summary');
 $fallback = get_theme_file_uri('/assets/images/figma-project-highlight.png');
 $social   = get_theme_file_uri('/assets/images/simk-home/social-icons.svg');
 ?>
-<div class="project-highlight row align-items-center g-4 g-lg-5" data-node-id="15:721">
+<div class="project-highlight row" data-node-id="15:721">
   <div class="col-12 col-lg-5 project-highlight__copy">
     <?php if ($summary): ?>
       <p class="summary project-highlight__summary"><?php echo esc_html($summary); ?></p>
@@ -25,7 +25,7 @@ $social   = get_theme_file_uri('/assets/images/simk-home/social-icons.svg');
     <?php endif; ?>
   </div>
 
-  <div class="col-12 col-lg-7">
+  <div class="col-12 col-lg-7 project-highlight__media">
     <?php if ($image_id): ?>
       <?php echo wp_get_attachment_image(
         $image_id,
