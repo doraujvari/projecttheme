@@ -4,7 +4,9 @@ get_header(); ?>
 
 <main id="main" class="site-main">
   <?php
-  if (have_posts()) : while (have_posts()) : the_post();
+  if (is_page('contact') || is_page('kapcsolat')) {
+    get_template_part('template-parts/flex/layout', 'contact');
+  } elseif (have_posts()) : while (have_posts()) : the_post();
 
     // ACF Flexible Content vorhanden?
     if (function_exists('have_rows') && have_rows('page_modules')) {
