@@ -4,7 +4,9 @@ get_header(); ?>
 
 <main id="main" class="site-main">
   <?php
-  if (is_page('contact') || is_page('kapcsolat')) {
+  if (is_page('about-us') || is_page('rolunk')) {
+    get_template_part('template-parts/flex/layout', 'about');
+  } elseif (is_page('contact') || is_page('kapcsolat')) {
     get_template_part('template-parts/flex/layout', 'contact');
   } elseif (have_posts()) {
     while (have_posts()) {

@@ -543,6 +543,259 @@ body.page-id-156 #content {
   border-color: #ff3714;
 }
 
+/* Figma About us page — node 69:645 */
+body.page-id-150 #masthead,
+body.page-id-150 #colophon {
+  display: none;
+}
+
+.projecttheme-about-page {
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: #000;
+  font-family: var(--theme-font-body);
+}
+
+.projecttheme-about-page__header {
+  position: relative;
+  height: 867px;
+  overflow: hidden;
+  background: #f5f5f5;
+}
+
+.projecttheme-about-page__hero {
+  position: absolute;
+  left: -118px;
+  top: -111px;
+  width: 1510px;
+  max-width: none;
+  height: 1095px;
+  object-fit: cover;
+  object-position: left top;
+}
+
+.projecttheme-about-page__curve-label {
+  position: absolute;
+  left: 116px;
+  top: 392px;
+  z-index: 4;
+  color: #181818;
+  font-family: var(--theme-font-heading);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  transform: rotate(-58deg);
+  transform-origin: center;
+}
+
+.projecttheme-about-page__nav {
+  position: absolute;
+  z-index: 5;
+  left: 22px;
+  right: 22px;
+  top: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.projecttheme-about-page__nav-left {
+  display: flex;
+  gap: 43px;
+}
+
+.projecttheme-about-page__nav a {
+  color: #303030;
+  text-decoration: none;
+}
+
+.projecttheme-about-page__nav a[aria-current="page"] {
+  color: #303030;
+}
+
+.projecttheme-about-page__nav a:hover,
+.projecttheme-about-page__nav a:focus-visible {
+  color: #ff3714;
+}
+
+.projecttheme-about-page__content {
+  width: 1094px;
+  max-width: calc(100% - 48px);
+  margin: 145px auto 0;
+}
+
+.projecttheme-about-page__cards {
+  display: grid;
+  grid-template-columns: repeat(2, 389px);
+  column-gap: 83px;
+  row-gap: 66px;
+  justify-content: center;
+  min-height: 552px;
+}
+
+.projecttheme-about-page__cards article {
+  text-align: center;
+}
+
+.projecttheme-about-page__cards h1,
+.projecttheme-about-page__cards h2 {
+  margin: 0 0 42px;
+  color: #1e1e1e;
+  font-family: var(--theme-font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.projecttheme-about-page__cards p {
+  margin: 0 auto;
+  max-width: 389px;
+  font-size: 20px;
+  line-height: 1.54;
+}
+
+.projecttheme-about-page__gallery {
+  margin-top: 42px;
+}
+
+.projecttheme-about-page__gallery h2 {
+  margin: 0 0 60px;
+  color: #1e1e1e;
+  font-family: var(--theme-font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.projecttheme-about-page__gallery-grid {
+  position: relative;
+  width: 1094px;
+  height: 751px;
+}
+
+.projecttheme-about-page__gallery-grid img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.projecttheme-about-page__gallery-a {
+  left: 0;
+  top: 0;
+  width: 677px;
+  height: 263px;
+}
+
+.projecttheme-about-page__gallery-b {
+  left: 699px;
+  top: 0;
+  width: 395px;
+  height: 263px;
+}
+
+.projecttheme-about-page__gallery-c {
+  left: 0;
+  top: 293px;
+  width: 345px;
+  height: 230px;
+}
+
+.projecttheme-about-page__gallery-d {
+  left: 373px;
+  top: 293px;
+  width: 326px;
+  height: 458px;
+}
+
+.projecttheme-about-page__gallery-e {
+  left: 721px;
+  top: 293px;
+  width: 373px;
+  height: 458px;
+}
+
+.projecttheme-about-page__gallery-f {
+  left: 0;
+  top: 550px;
+  width: 345px;
+  height: 201px;
+}
+
+.projecttheme-about-page__footer {
+  position: relative;
+  height: 717px;
+  margin-top: -201px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.projecttheme-about-page__pink-line,
+.projecttheme-about-page__yellow-line,
+.projecttheme-about-page__red-line,
+.projecttheme-about-page__loop,
+.projecttheme-about-page__footer-nav,
+.projecttheme-about-page__social {
+  position: absolute;
+}
+
+.projecttheme-about-page__pink-line {
+  left: -10px;
+  bottom: -20px;
+  width: 605px;
+  height: 562px;
+}
+
+.projecttheme-about-page__yellow-line {
+  left: -95px;
+  bottom: 35px;
+  width: 605px;
+  height: 494px;
+}
+
+.projecttheme-about-page__red-line {
+  right: 230px;
+  top: 20px;
+  width: 160px;
+  height: 252px;
+}
+
+.projecttheme-about-page__loop {
+  right: -45px;
+  bottom: 35px;
+  width: 427px;
+  height: 376px;
+}
+
+.projecttheme-about-page__footer-nav {
+  left: 50%;
+  top: 319px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 36px;
+  font-size: 20px;
+  white-space: nowrap;
+}
+
+.projecttheme-about-page__footer-nav a {
+  color: #000;
+  text-decoration: none;
+}
+
+.projecttheme-about-page__footer-nav .is-active {
+  color: #ff3714;
+}
+
+.projecttheme-about-page__social {
+  left: 50%;
+  top: 384px;
+  transform: translateX(-50%);
+}
+
 @media (max-width: 991.98px) {
   .projecttheme-landing-page {
     padding: 2rem 1.5rem;
@@ -572,65 +825,7 @@ body.page-id-156 #content {
   .project-highlight__text {
     max-width: none;
   }
-}
 
-.landing_page.section,
-.project_highlight.section {
-  padding-top: 0;
-  padding-bottom: 0;
-}
-
-/*** Landing image — bleeds off the top, left and right; bottom laps over the page ***/
-.landing_image.section {
-  position: relative;
-  z-index: 2; /* the artwork's bottom sits on top of the white section that follows */
-  width: 100%;
-  max-width: none;
-  /* overrides Bootstrap .py-5 utilities */
-  padding: 0 !important;
-  /* pull the white section up underneath the bottom of the picture */
-  margin-bottom: calc(-1 * clamp(2rem, 5vw, 5rem));
-  background: transparent;
-  overflow: visible;
-}
-
-.landing_image > .container-lg {
-  width: 100%;
-  max-width: none;
-  padding-left: 0;
-  padding-right: 0;
-  overflow: visible;
-}
-
-/* Slot is wider than the artwork, so the picture is cropped at the top and
-   hangs off both sides of the page. No fill: the artwork sits on the white page. */
-.landing_image .projecttheme-landing-page--figma {
-  position: relative;
-  width: 100%;
-  aspect-ratio: auto;
-  height: min(calc(100vw * 0.66), 88vh);
-  min-height: 18rem;
-  padding: 0;
-  overflow: hidden; /* crops the over-wide picture left and right */
-  background: transparent;
-}
-
-.landing_image .projecttheme-landing-page--figma .projecttheme-landing-page__image,
-.landing_image .projecttheme-landing-page__image--figma {
-  position: absolute;
-  top: 0;
-  left: -6%; /* 12% over-wide: 6% cropped away on each side */
-  display: block;
-  width: 112%;
-  max-width: none;
-  height: 100%;
-  object-fit: cover;
-  object-position: center bottom; /* keeps the bottom edge of the artwork */
-  border-radius: 0;
-  box-shadow: none;
-}
-
-@media (max-width: 991.98px) {
   .projecttheme-contact-page__header {
     height: 68vw;
     max-height: 867px;
@@ -639,6 +834,7 @@ body.page-id-156 #content {
   .projecttheme-contact-page__hero {
     width: 100%;
     height: 100%;
+    top: -25%;
   }
 
   .projecttheme-contact-page__nav {
@@ -667,6 +863,54 @@ body.page-id-156 #content {
     top: auto;
     justify-self: start;
   }
+
+  .projecttheme-about-page__header {
+    height: 68vw;
+  }
+
+  .projecttheme-about-page__hero {
+    left: 0;
+    width: 100%;
+    height: 100%;
+    top: -25%;
+  }
+
+  .projecttheme-about-page__curve-label {
+    left: 78px;
+    top: 36%;
+    font-size: clamp(36px, 5.2vw, 56px);
+  }
+
+  .projecttheme-about-page__content {
+    margin-top: 80px;
+  }
+
+  .projecttheme-about-page__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .projecttheme-about-page__gallery-grid {
+    position: static;
+    display: grid;
+    width: 100%;
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(3, 230px);
+    gap: 20px;
+  }
+
+  .projecttheme-about-page__gallery-a,
+  .projecttheme-about-page__gallery-b,
+  .projecttheme-about-page__gallery-c,
+  .projecttheme-about-page__gallery-d,
+  .projecttheme-about-page__gallery-e,
+  .projecttheme-about-page__gallery-f {
+    position: static;
+    grid-column: auto;
+    grid-row: auto;
+    width: 100%;
+    height: 230px;
+  }
 }
 
 @media (max-width: 575.98px) {
@@ -689,6 +933,66 @@ body.page-id-156 #content {
 
   .projecttheme-contact-page__field label {
     max-width: calc(100% - 30px);
+    font-size: 14px;
+  }
+
+  .projecttheme-about-page__nav {
+    left: 16px;
+    right: 16px;
+    font-size: 16px;
+  }
+
+  .projecttheme-about-page__nav-left {
+    gap: 18px;
+  }
+
+  .projecttheme-about-page__content {
+    max-width: calc(100% - 32px);
+  }
+
+  .projecttheme-about-page__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .projecttheme-about-page__curve-label {
+    left: 48px;
+    top: 34%;
+    font-size: 34px;
+  }
+
+  .projecttheme-about-page__cards h1,
+  .projecttheme-about-page__cards h2,
+  .projecttheme-about-page__gallery h2 {
+    font-size: 28px;
+  }
+
+  .projecttheme-about-page__cards p {
+    font-size: 18px;
+  }
+
+  .projecttheme-about-page__gallery-grid {
+    position: static;
+    display: grid;
+    width: 100%;
+    height: auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, 220px);
+    gap: 16px;
+  }
+
+  .projecttheme-about-page__gallery-a,
+  .projecttheme-about-page__gallery-b,
+  .projecttheme-about-page__gallery-c,
+  .projecttheme-about-page__gallery-d,
+  .projecttheme-about-page__gallery-e,
+  .projecttheme-about-page__gallery-f {
+    position: static;
+    width: 100%;
+    height: 220px;
+  }
+
+  .projecttheme-about-page__footer-nav {
+    gap: 12px;
     font-size: 14px;
   }
 }
