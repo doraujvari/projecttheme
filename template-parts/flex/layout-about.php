@@ -3,6 +3,7 @@
 $asset = get_theme_file_uri('/assets/images/about/');
 $hero = get_theme_file_uri('/assets/images/simk-landing-detail.svg');
 ?>
+<div class="projecttheme-about-page-wrap">
 <div class="projecttheme-about-page" data-node-id="69:645">
   <header class="projecttheme-about-page__header">
     <nav class="projecttheme-about-page__nav" aria-label="<?php esc_attr_e('Primary navigation', 'textdomaintomodify'); ?>">
@@ -13,7 +14,7 @@ $hero = get_theme_file_uri('/assets/images/simk-landing-detail.svg');
       <a href="<?php echo esc_url(home_url('/profile/')); ?>">Profil</a>
     </nav>
     <img class="projecttheme-about-page__hero" src="<?php echo esc_url($hero); ?>" width="1509" height="1095" alt="" loading="eager" fetchpriority="high">
-    <img class="projecttheme-about-page__curve-label" src="<?php echo esc_url($asset . 'rolunk.svg'); ?>" width="176" height="217" alt="Rólunk">
+    <div class="projecttheme-about-page__curve-label" aria-hidden="true">Rólunk</div>
   </header>
 
   <main class="projecttheme-about-page__content">
@@ -50,4 +51,5 @@ $hero = get_theme_file_uri('/assets/images/simk-landing-detail.svg');
     </nav>
     <img class="projecttheme-about-page__social" src="<?php echo esc_url($asset . 'social-icons.svg'); ?>" width="183" height="43" alt="Közösségi média">
   </footer>
+</div>
 </div>
