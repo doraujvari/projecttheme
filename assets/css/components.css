@@ -580,16 +580,13 @@ body.page-id-150 #colophon {
 
 .projecttheme-about-page__curve-label {
   position: absolute;
-  left: 166px;
-  top: 512px;
+  left: 92px;
+  top: 320px;
   z-index: 4;
-  color: #181818;
-  font-family: var(--theme-font-heading);
-  font-size: 56px;
-  font-weight: 700;
-  line-height: 1;
-  transform: rotate(-58deg);
-  transform-origin: center;
+  width: 176px;
+  height: 217px;
+  max-width: none;
+  transform: none;
 }
 
 .projecttheme-about-page__nav {
@@ -628,6 +625,8 @@ body.page-id-150 #colophon {
   width: 1094px;
   max-width: calc(100% - 48px);
   margin: 145px auto 0;
+  position: relative;
+  left: 4px;
 }
 
 .projecttheme-about-page__cards {
@@ -639,6 +638,8 @@ body.page-id-150 #colophon {
   row-gap: 66px;
   justify-content: start;
   min-height: 552px;
+  position: relative;
+  left: -8px;
 }
 
 .projecttheme-about-page__cards article {
@@ -757,16 +758,16 @@ body.page-id-150 #colophon {
 }
 
 .projecttheme-about-page__pink-line {
-  left: 25px;
+  left: 246px;
   top: 184px;
   width: 318px;
   height: 378px;
 }
 
 .projecttheme-about-page__yellow-line {
-  left: 260px;
+  left: 481px;
   top: 494px;
-  width: 606px;
+  width: 605px;
   height: 494px;
 }
 
@@ -896,9 +897,11 @@ body.page-id-150 #colophon {
 
   .projecttheme-about-page__content {
     margin-top: 80px;
+    left: 0;
   }
 
   .projecttheme-about-page__cards {
+    left: 0;
     width: 100%;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

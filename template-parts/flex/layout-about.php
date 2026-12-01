@@ -13,7 +13,7 @@ $hero = get_theme_file_uri('/assets/images/simk-landing-detail.svg');
       <a href="<?php echo esc_url(home_url('/profile/')); ?>">Profil</a>
     </nav>
     <img class="projecttheme-about-page__hero" src="<?php echo esc_url($hero); ?>" width="1509" height="1095" alt="" loading="eager" fetchpriority="high">
-    <div class="projecttheme-about-page__curve-label" aria-hidden="true">Rólunk</div>
+    <img class="projecttheme-about-page__curve-label" src="<?php echo esc_url($asset . 'rolunk.svg'); ?>" width="176" height="217" alt="Rólunk">
   </header>
 
   <main class="projecttheme-about-page__content">
