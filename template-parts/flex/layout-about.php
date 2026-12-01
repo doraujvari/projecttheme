@@ -38,18 +38,5 @@ $hero = get_theme_file_uri('/assets/images/simk-landing-detail.svg');
     </section>
   </main>
 
-  <footer class="projecttheme-about-page__footer">
-    <img class="projecttheme-about-page__pink-line" src="<?php echo esc_url($asset . 'pink-line.svg'); ?>" alt="">
-    <img class="projecttheme-about-page__yellow-line" src="<?php echo esc_url($asset . 'yellow-line.svg'); ?>" alt="">
-    <img class="projecttheme-about-page__red-line" src="<?php echo esc_url($asset . 'red-line.svg'); ?>" alt="">
-    <img class="projecttheme-about-page__loop" src="<?php echo esc_url($asset . 'footer-loop.svg'); ?>" alt="">
-    <nav class="projecttheme-about-page__footer-nav" aria-label="Footer navigation">
-      <a href="<?php echo esc_url(home_url('/')); ?>">Kezdőlap</a>
-      <a href="<?php echo esc_url(home_url('/about-us/')); ?>" class="is-active">Rólunk</a>
-      <a href="<?php echo esc_url(home_url('/contact/#kapcsolat')); ?>">Kapcsolat</a>
-      <a href="<?php echo esc_url(home_url('/profile/')); ?>">Profil</a>
-    </nav>
-    <img class="projecttheme-about-page__social" src="<?php echo esc_url($asset . 'social-icons.svg'); ?>" width="183" height="43" alt="Közösségi média">
-  </footer>
 </div>
 </div>
