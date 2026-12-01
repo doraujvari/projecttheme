@@ -976,6 +976,189 @@ body.page-id-150 .projecttheme-about-page__nav {
   line-height: 1;
 }
 
+/* FINAL LOCK: About us page exact Figma canvas with proportional scale */
+body.page-id-150 #content {
+  overflow-x: hidden !important;
+}
+
+body.page-id-150 .projecttheme-about-page-wrap {
+  --about-scale: min(1, calc(100vw / 1280));
+  display: block !important;
+  position: relative !important;
+  width: min(100vw, 1280px) !important;
+  height: calc(2716px * var(--about-scale)) !important;
+  margin: 0 auto !important;
+  overflow: hidden !important;
+  background: #fff !important;
+}
+
+body.page-id-150 .projecttheme-about-page-wrap > .projecttheme-about-page {
+  display: block !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: 1280px !important;
+  height: 2716px !important;
+  max-width: none !important;
+  margin: 0 !important;
+  transform-origin: top left !important;
+  transform: scale(var(--about-scale)) !important;
+  overflow: hidden !important;
+  background: #fff !important;
+}
+
+body.page-id-150 .projecttheme-about-page__header {
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: 1280px !important;
+  height: 867px !important;
+  overflow: hidden !important;
+  background: #f5f5f5 !important;
+}
+
+body.page-id-150 .projecttheme-about-page__hero {
+  position: absolute !important;
+  left: -118px !important;
+  top: -111px !important;
+  width: 1510px !important;
+  height: 1095px !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: left top !important;
+}
+
+body.page-id-150 .projecttheme-about-page__nav {
+  position: absolute !important;
+  left: 22px !important;
+  top: 11px !important;
+  width: 1233px !important;
+  right: auto !important;
+  z-index: 3 !important;
+  font-size: 20px !important;
+  font-weight: 500 !important;
+  line-height: 1 !important;
+}
+
+body.page-id-150 .projecttheme-about-page__nav-left {
+  gap: 43px !important;
+}
+
+body.page-id-150 .projecttheme-about-page__curve-label {
+  position: absolute !important;
+  left: 184px !important;
+  top: 640px !important;
+  z-index: 3 !important;
+  width: auto !important;
+  height: auto !important;
+  color: #111 !important;
+  font-family: var(--theme-font-heading) !important;
+  font-size: 56px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  transform: rotate(-58deg) !important;
+  transform-origin: center !important;
+}
+
+body.page-id-150 .projecttheme-about-page__content {
+  position: absolute !important;
+  left: 97px !important;
+  top: 1012px !important;
+  width: 1094px !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+
+body.page-id-150 .projecttheme-about-page__cards {
+  position: absolute !important;
+  left: 121px !important;
+  top: 0 !important;
+  width: 836px !important;
+  min-height: 552px !important;
+  margin: 0 !important;
+  grid-template-columns: repeat(2, 376.5px) !important;
+  column-gap: 83px !important;
+  row-gap: 66px !important;
+}
+
+body.page-id-150 .projecttheme-about-page__cards h1,
+body.page-id-150 .projecttheme-about-page__cards h2 {
+  margin: 0 0 42px !important;
+  font-size: 32px !important;
+}
+
+body.page-id-150 .projecttheme-about-page__cards article:nth-child(3) h2 {
+  margin-bottom: 38px !important;
+}
+
+body.page-id-150 .projecttheme-about-page__cards p {
+  max-width: 389px !important;
+  font-size: 20px !important;
+  line-height: 1.54 !important;
+}
+
+body.page-id-150 .projecttheme-about-page__gallery {
+  position: absolute !important;
+  left: 0 !important;
+  top: 594px !important;
+  width: 1094px !important;
+  margin: 0 !important;
+}
+
+body.page-id-150 .projecttheme-about-page__gallery h2 {
+  margin: 0 0 54px !important;
+  font-size: 32px !important;
+}
+
+body.page-id-150 .projecttheme-about-page__gallery-grid {
+  position: relative !important;
+  width: 1094px !important;
+  height: 751px !important;
+}
+
+body.page-id-150 .projecttheme-about-page__gallery-grid img {
+  position: absolute !important;
+  object-fit: cover !important;
+}
+
+body.page-id-150 .projecttheme-about-page__gallery-a { left: 0 !important; top: 0 !important; width: 677px !important; height: 263px !important; }
+body.page-id-150 .projecttheme-about-page__gallery-b { left: 699px !important; top: 0 !important; width: 395px !important; height: 263px !important; }
+body.page-id-150 .projecttheme-about-page__gallery-c { left: 0 !important; top: 293px !important; width: 345px !important; height: 230px !important; }
+body.page-id-150 .projecttheme-about-page__gallery-d { left: 373px !important; top: 293px !important; width: 326px !important; height: 458px !important; }
+body.page-id-150 .projecttheme-about-page__gallery-e { left: 721px !important; top: 293px !important; width: 373px !important; height: 458px !important; }
+body.page-id-150 .projecttheme-about-page__gallery-f { left: 0 !important; top: 550px !important; width: 345px !important; height: 201px !important; }
+
+body.page-id-150 .projecttheme-about-page__footer {
+  position: absolute !important;
+  left: -221px !important;
+  top: 2248px !important;
+  width: 1631px !important;
+  height: 717px !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+}
+
+body.page-id-150 .projecttheme-about-page__pink-line { left: 246px !important; top: 184px !important; width: 318px !important; height: 378px !important; }
+body.page-id-150 .projecttheme-about-page__yellow-line { left: 481px !important; top: 494px !important; width: 605px !important; height: 494px !important; }
+body.page-id-150 .projecttheme-about-page__red-line { left: 1403px !important; top: 36px !important; width: 160px !important; height: 252px !important; right: auto !important; }
+body.page-id-150 .projecttheme-about-page__loop { left: 1204px !important; top: 146px !important; width: 427px !important; height: 376px !important; }
+
+body.page-id-150 .projecttheme-about-page__footer-nav {
+  left: 665px !important;
+  top: 319px !important;
+  transform: none !important;
+  gap: 36px !important;
+  font-size: 20px !important;
+}
+
+body.page-id-150 .projecttheme-about-page__social {
+  left: 770px !important;
+  top: 384px !important;
+  width: 183px !important;
+  height: 43px !important;
+  transform: none !important;
+}
+
 body.page-id-150 .projecttheme-about-page__nav-left {
   gap: 43px;
 }
