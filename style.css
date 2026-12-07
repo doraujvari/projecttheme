@@ -7,3 +7,503 @@ Description: Einfach bearbeitbares WordPress-Startertheme ohne Build-Schritt.
 Version: 1.0.0
 Text Domain: textdomaintomodify
 */
+
+/* =========================================
+   ABOUT PAGE – GENERAL
+========================================= */
+
+.projecttheme-about-page {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #ffffff;
+    color: #171717;
+    font-family: inherit;
+}
+
+.projecttheme-about-page *,
+.projecttheme-about-page *::before,
+.projecttheme-about-page *::after {
+    box-sizing: border-box;
+}
+
+.projecttheme-about-page img {
+    display: block;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.projecttheme-about-page__header {
+    position: relative;
+    width: 100%;
+    height: clamp(390px, 33vw, 525px);
+    overflow: hidden;
+    background: #fff8f6;
+}
+
+.projecttheme-about-page__hero {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.projecttheme-about-page__nav {
+    position: absolute;
+    z-index: 5;
+
+    top: 14px;
+    left: 22px;
+    right: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    font-size: 10px;
+    line-height: 1;
+}
+
+.projecttheme-about-page__nav-left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.projecttheme-about-page__nav a {
+    color: #171717;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.projecttheme-about-page__nav a:hover {
+    opacity: .6;
+}
+
+.projecttheme-about-page__curve-label {
+    position: absolute;
+    z-index: 3;
+
+    left: 17%;
+    bottom: 15%;
+
+    width: 110px;
+    height: auto;
+
+    max-width: none;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.projecttheme-about-page__content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 580px;
+
+    margin: 0 auto;
+    padding: 60px 24px 0;
+}
+
+
+/* =========================================
+   INTRODUCTION CARDS
+========================================= */
+
+.projecttheme-about-page__cards {
+    width: 100%;
+    max-width: 390px;
+
+    margin: 0 auto 36px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    column-gap: 30px;
+    row-gap: 32px;
+
+    text-align: center;
+}
+
+.projecttheme-about-page__cards article {
+    min-width: 0;
+}
+
+.projecttheme-about-page__cards h1,
+.projecttheme-about-page__cards h2 {
+    margin: 0 0 24px;
+
+    font-size: 16px;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.projecttheme-about-page__cards p {
+    margin: 0;
+
+    font-size: 10px;
+    line-height: 1.55;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   GALLERY
+========================================= */
+
+.projecttheme-about-page__gallery {
+    width: 100%;
+    max-width: 480px;
+
+    margin: 0 auto;
+    padding: 0 0 45px;
+}
+
+.projecttheme-about-page__gallery h2 {
+    margin: 0 0 23px;
+
+    font-size: 15px;
+    line-height: 1.3;
+    font-weight: 700;
+    text-align: left;
+}
+
+.projecttheme-about-page__gallery-grid {
+    display: grid;
+
+    width: 100%;
+
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+
+    grid-template-rows:
+        118px
+        102px
+        88px;
+
+    gap: 12px;
+
+    align-items: stretch;
+}
+
+.projecttheme-about-page__gallery-grid img {
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    max-width: none;
+
+    object-fit: cover;
+    object-position: center;
+
+    margin: 0;
+}
+
+
+/* Top row */
+
+.projecttheme-about-page__gallery-a {
+    grid-column: 1 / 8;
+    grid-row: 1;
+}
+
+.projecttheme-about-page__gallery-b {
+    grid-column: 8 / 13;
+    grid-row: 1;
+}
+
+
+/* Middle row */
+
+.projecttheme-about-page__gallery-c {
+    grid-column: 1 / 5;
+    grid-row: 2;
+}
+
+.projecttheme-about-page__gallery-d {
+    grid-column: 5 / 8;
+    grid-row: 2 / 4;
+}
+
+.projecttheme-about-page__gallery-e {
+    grid-column: 8 / 13;
+    grid-row: 2 / 4;
+}
+
+
+/* Bottom row */
+
+.projecttheme-about-page__gallery-f {
+    grid-column: 1 / 5;
+    grid-row: 3;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.projecttheme-about-page__footer {
+    position: relative;
+
+    width: 100%;
+    min-height: 140px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 8px 20px 20px;
+
+    overflow: hidden;
+}
+
+
+/* Decorative SVG elements */
+
+.projecttheme-about-page__footer > img:not(
+    .projecttheme-about-page__social
+) {
+    position: absolute;
+    z-index: 0;
+
+    height: auto;
+    max-width: none;
+
+    pointer-events: none;
+}
+
+.projecttheme-about-page__pink-line {
+    left: -20px;
+    bottom: -5px;
+    width: 165px;
+}
+
+.projecttheme-about-page__yellow-line {
+    left: -35px;
+    bottom: -15px;
+    width: 145px;
+}
+
+.projecttheme-about-page__red-line {
+    right: -25px;
+    bottom: 10px;
+    width: 110px;
+}
+
+.projecttheme-about-page__loop {
+    right: -10px;
+    bottom: -25px;
+    width: 130px;
+}
+
+
+/* Footer navigation */
+
+.projecttheme-about-page__footer-nav {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+
+    margin: 0 auto 17px;
+
+    font-size: 9px;
+}
+
+.projecttheme-about-page__footer-nav a {
+    color: #171717;
+    text-decoration: none;
+}
+
+.projecttheme-about-page__footer-nav a.is-active {
+    color: #ff321b;
+}
+
+
+/* Social icons */
+
+.projecttheme-about-page__social {
+    position: relative;
+    z-index: 2;
+
+    width: 90px;
+    height: auto;
+
+    max-width: none;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (min-width: 700px) {
+
+    .projecttheme-about-page__content {
+        max-width: 900px;
+        padding-top: 75px;
+    }
+
+    .projecttheme-about-page__cards {
+        max-width: 600px;
+        column-gap: 65px;
+        row-gap: 45px;
+    }
+
+    .projecttheme-about-page__cards h1,
+    .projecttheme-about-page__cards h2 {
+        font-size: 20px;
+    }
+
+    .projecttheme-about-page__cards p {
+        font-size: 13px;
+    }
+
+    .projecttheme-about-page__gallery {
+        max-width: 760px;
+        padding-bottom: 60px;
+    }
+
+    .projecttheme-about-page__gallery-grid {
+        grid-template-rows: 180px 155px 130px;
+        gap: 16px;
+    }
+
+    .projecttheme-about-page__gallery h2 {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .projecttheme-about-page__header {
+        height: 390px;
+    }
+
+    .projecttheme-about-page__hero {
+        object-position: center center;
+    }
+
+    .projecttheme-about-page__nav {
+        top: 14px;
+        left: 22px;
+        right: 22px;
+        font-size: 9px;
+    }
+
+    .projecttheme-about-page__nav-left {
+        gap: 25px;
+    }
+
+    .projecttheme-about-page__curve-label {
+        width: 105px;
+        left: 17%;
+        bottom: 15%;
+    }
+
+    .projecttheme-about-page__content {
+        padding: 60px 8.5% 0;
+    }
+
+    .projecttheme-about-page__cards {
+        max-width: 390px;
+        column-gap: 25px;
+        row-gap: 32px;
+        margin-bottom: 22px;
+    }
+
+    .projecttheme-about-page__cards h1,
+    .projecttheme-about-page__cards h2 {
+        font-size: 15px;
+        margin-bottom: 22px;
+    }
+
+    .projecttheme-about-page__cards p {
+        font-size: 9px;
+        line-height: 1.6;
+    }
+
+    .projecttheme-about-page__gallery {
+        max-width: 100%;
+        padding-bottom: 40px;
+    }
+
+    .projecttheme-about-page__gallery h2 {
+        font-size: 15px;
+        margin-bottom: 23px;
+    }
+
+    .projecttheme-about-page__gallery-grid {
+        grid-template-rows:
+            118px
+            102px
+            88px;
+
+        gap: 12px;
+    }
+
+    .projecttheme-about-page__footer {
+        min-height: 140px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .projecttheme-about-page__content {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .projecttheme-about-page__cards {
+        column-gap: 18px;
+    }
+
+    .projecttheme-about-page__cards p {
+        font-size: 8.5px;
+    }
+
+    .projecttheme-about-page__gallery-grid {
+        grid-template-rows:
+            95px
+            85px
+            75px;
+
+        gap: 8px;
+    }
+
+    .projecttheme-about-page__footer-nav {
+        gap: 13px;
+        font-size: 8px;
+    }
+
+}
+
