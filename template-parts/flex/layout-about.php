@@ -1,6 +1,5 @@
 <?php
 
-<?php
 /** About us page – Figma node 69:645 */
 
 $asset = get_theme_file_uri('/assets/images/about/');
