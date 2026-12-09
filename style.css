@@ -505,5 +505,57 @@ Text Domain: textdomaintomodify
         font-size: 8px;
     }
 
+    /* Main account page */
+.account-page {
+    position: relative;
+    min-height: 560px;
+    background: #ffffff;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Decorative SVG elements */
+.account-page .deco {
+    position: absolute;
+    z-index: -1;
+    height: auto;
+    pointer-events: none;
+}
+
+/* Left decoration */
+.account-page .deco-left {
+    width: clamp(110px, 23vw, 220px);
+    left: 0;
+    bottom: 0;
+}
+
+/* Right decoration */
+.account-page .deco-right {
+    width: clamp(110px, 23vw, 220px);
+    right: 0;
+    bottom: 0;
+}
+
+/* Actual page content */
+.account-content {
+    position: relative;
+    z-index: 1;
+    min-height: 560px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .account-page {
+        min-height: 650px;
+    }
+
+    .account-content {
+        min-height: 650px;
+    }
+
+    .account-page .deco {
+        width: 115px;
+    }
+}
 }
 
