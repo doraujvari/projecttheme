@@ -1357,35 +1357,14 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
-                "layout_6afc46b05acc4": {
-                    "key": "layout_6afc46b05acc4",
+                "layout_6b26671f7e786": {
+                    "key": "layout_6b26671f7e786",
                     "name": "project_highlight",
                     "label": "Project Highlight",
                     "display": "block",
                     "sub_fields": [
                         {
-                            "key": "field_6afc46bf5acc6",
-                            "label": "Summary",
-                            "name": "summary",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "",
-                            "maxlength": "",
-                            "allow_in_bindings": 0,
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
-                            "key": "field_6afc46ca5acc7",
+                            "key": "field_6b26699f7e788",
                             "label": "Title",
                             "name": "title",
                             "aria-label": "",
@@ -1398,7 +1377,7 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "default_value": "",
+                            "default_value": "Title",
                             "maxlength": "",
                             "allow_in_bindings": 0,
                             "placeholder": "",
@@ -1406,7 +1385,7 @@
                             "append": ""
                         },
                         {
-                            "key": "field_6afc46d15acc8",
+                            "key": "field_6b2669b37e789",
                             "label": "Text",
                             "name": "text",
                             "aria-label": "",
@@ -1419,7 +1398,7 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "default_value": "",
+                            "default_value": "Text",
                             "allow_in_bindings": 0,
                             "tabs": "all",
                             "toolbar": "full",
@@ -1427,7 +1406,7 @@
                             "delay": 0
                         },
                         {
-                            "key": "field_6afc46de5acc9",
+                            "key": "field_6b2669c57e78a",
                             "label": "Image",
                             "name": "image",
                             "aria-label": "",
@@ -1453,6 +1432,27 @@
                             "mime_types": "",
                             "allow_in_bindings": 0,
                             "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_6b2669d47e78b",
+                            "label": "Summary",
+                            "name": "summary",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Summary",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
                         }
                     ],
                     "min": "",
@@ -1468,16 +1468,120 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
-                "layout_6b00536ca0c74": {
-                    "key": "layout_6b00536ca0c74",
-                    "name": "landing_image",
-                    "label": "Landing Image",
+                "layout_6b266bdf85ea7": {
+                    "key": "layout_6b266bdf85ea7",
+                    "name": "text_zweispaltig_mit_titel",
+                    "label": "Text zweispaltig mit Titel",
                     "display": "block",
                     "sub_fields": [
                         {
-                            "key": "field_6b005381a0c76",
-                            "label": "Landing image",
-                            "name": "landing_image",
+                            "key": "field_6b266c0885ea9",
+                            "label": "Title_left",
+                            "name": "title_left",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b266c1185eaa",
+                            "label": "Text_left",
+                            "name": "text_left",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Text",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 1,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_6b266d17ff054",
+                            "label": "Title_right",
+                            "name": "title_right",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b266d29ff055",
+                            "label": "Text_right",
+                            "name": "text_right",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 1,
+                            "delay": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_6b267b1a35b0b": {
+                    "key": "layout_6b267b1a35b0b",
+                    "name": "intro_image",
+                    "label": "Intro Image",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b267b2a35b0d",
+                            "label": "Intro Image",
+                            "name": "intro_image",
                             "aria-label": "",
                             "type": "image",
                             "instructions": "",
@@ -1501,92 +1605,6 @@
                             "mime_types": "",
                             "allow_in_bindings": 0,
                             "preview_size": "medium"
-                        }
-                    ],
-                    "min": "",
-                    "max": "",
-                    "acfe_flexible_category": [
-                        "Interaktive Elemente"
-                    ],
-                    "acfe_flexible_render_template": false,
-                    "acfe_flexible_render_style": false,
-                    "acfe_flexible_render_script": false,
-                    "acfe_flexible_thumbnail": false,
-                    "acfe_flexible_settings": false,
-                    "acfe_flexible_settings_size": false,
-                    "acfe_flexible_modal_edit_size": false
-                },
-                "layout_6b056e9bd3e70": {
-                    "key": "layout_6b056e9bd3e70",
-                    "name": "form",
-                    "label": "Form",
-                    "display": "table",
-                    "sub_fields": [
-                        {
-                            "key": "field_6b056ee3d3e73",
-                            "label": "Title",
-                            "name": "title",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "",
-                            "maxlength": "",
-                            "allow_in_bindings": 0,
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
-                            "key": "field_6b056eb5d3e72",
-                            "label": "Form",
-                            "name": "form",
-                            "aria-label": "",
-                            "type": "textarea",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "",
-                            "acfe_textarea_code": 0,
-                            "maxlength": "",
-                            "allow_in_bindings": 0,
-                            "rows": "",
-                            "placeholder": "",
-                            "new_lines": ""
-                        },
-                        {
-                            "key": "field_6b056ef2d3e74",
-                            "label": "Button",
-                            "name": "button",
-                            "aria-label": "",
-                            "type": "acfe_button",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "button_value": "Küldés",
-                            "button_type": "button",
-                            "button_class": "acf-button button button-secondary",
-                            "button_id": "",
-                            "button_before": "",
-                            "button_after": "",
-                            "button_ajax": 0,
-                            "allow_in_bindings": 0
                         }
                     ],
                     "min": "",
@@ -1642,5 +1660,5 @@
             "json"
         ]
     },
-    "modified": 1795518270
+    "modified": 1798472656
 }

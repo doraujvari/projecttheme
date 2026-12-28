@@ -15,6 +15,6 @@
   min-height: 100vh;
 }
 
-body {
-  background-color: var(--theme-color-background-primary);
+body{
+  background-color: var(--theme-color-body);
 }

@@ -82,9 +82,9 @@
                 "id": ""
             },
             "choices": {
-                "Überall": "everywhere",
-                "Nur Mobil": "only-mobile",
-                "Nur Desktop": "only-desktop"
+                "everywhere": "Überall",
+                "only-mobile": "Nur Mobil",
+                "only-desktop": "Nur Desktop"
             },
             "default_value": "Überall",
             "return_format": "value",
@@ -138,7 +138,7 @@
                 "0": "kein Abstand",
                 "py-2": "kleiner Abstand",
                 "py-5": "normaler Abstand",
-                "py-10": "großer Abstand"
+                "py-6": "großer Abstand"
             },
             "default_value": "py-5",
             "return_format": "value",
@@ -180,5 +180,5 @@
             "json"
         ]
     },
-    "modified": 1793370314
+    "modified": 1798473163
 }

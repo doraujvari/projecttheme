@@ -81,11 +81,11 @@ while (have_rows('page_modules')) : the_row();
     case 'project_highlight':
       get_template_part('template-parts/flex/layout', 'project-highlight'); break;
 
-    case 'landing_page':
-      get_template_part('template-parts/flex/layout', 'landing-page'); break;
+    case 'text_zweispaltig_mit_titel':
+      get_template_part('template-parts/flex/layout', 'text-zweispaltig-mit-titel'); break;
 
-    case 'landing_image':
-      get_template_part('template-parts/flex/layout', 'landing-page'); break;
+    case 'intro_image':
+      get_template_part('template-parts/flex/layout', 'intro-image'); break;
   }
 
   if (function_exists('section_close')) {

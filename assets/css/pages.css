@@ -3,3 +3,5 @@
  *
  * Add page-specific theme styles here.
  */
+
+ .py-6 { padding-top: 6rem !important; padding-bottom: 6rem !important; }

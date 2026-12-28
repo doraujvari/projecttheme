@@ -3,27 +3,10 @@
  */
 html,
 body {
-  color: var(--theme-color-text-primary);
-  font-family: var(--theme-font-body);
-  line-height: var(--theme-line-height-body);
-  font-weight: 400;
-  font-size: var(--theme-font-size-body);
-}
-
-h1,
-h2,
-h3,
-h4,
-h5 {
-  font-family: var(--theme-font-heading);
-  font-weight: 700;
-  font-size: var(--theme-font-size-subheading);
-}
-
-h6 {
-  font-family: var(--theme-font-heading);
-  font-weight: 800;
-  font-size: var(--theme-font-size-heading);
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 a,
@@ -47,4 +30,71 @@ a:active {
   font-size: 1.6rem;
   line-height: 1.5;
   margin-bottom: 2rem;
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Figtree';
+  src: url('../fonts/figtree-v9-latin-regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Figtree';
+  src: url('../fonts/figtree-400.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Figtree';
+  src: url('../fonts/figtree-500.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Figtree:Bold';
+  src: url('../fonts/figtree-700.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Figtree';
+  src: url('../fonts/figtree-v9-latin-300.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Figtree';
+  src: url('../fonts/figtree-v9-latin-800.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Figtree:Black';
+  src: url('../fonts/figtree-v9-latin-900.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--theme-font-heading);
+  line-height: var(--theme-line-height-heading);
+  font-weight: 700;
 }

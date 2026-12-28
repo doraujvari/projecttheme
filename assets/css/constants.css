@@ -4,26 +4,24 @@
  * Keep colors and reusable theme values here.
  */
 :root {
-  --theme-color-primary: #FF3714;
-  --theme-color-secondary: #FF97DC;
-  --theme-color-tetrary: #FFE812;
-  --theme-color-quaternary: #9B299B;
-  --theme-color-fifth: #217FFF;
-  --theme-color-sixth: #1FE5CD;
-  --theme-color-seventh: #77E21A;
-  --theme-color-eighth: #FF65CE;
-  --theme-color-background-primary: #FFFFFF;
-  --theme-color-background-secondary: #FFF7F5;
-  --theme-color-highlight: #FFC7BE;
-  --theme-color-button-default: #AE270F;
-  --theme-color-text-primary: #1E1E1E;
+  --theme-color-primary: #ff3714;
+  --theme-color-primary2: #FFE812;
+  --theme-color-primary3: #77E21A;
+  --theme-color-primary4: #1FE5CD;
+  --theme-color-primary5: #217FFF;
+  --theme-color-primary6: #FF97DC;
+  --theme-color-primary7: #FF65CE;
+  --theme-color-primary8: #9B299B;
 
+  --theme-color-secondary: #AE270F;
+  --theme-color-body: #ffffff;
   --theme-transition: all 0.3s ease-in-out;
 
   --theme-font-body: 'Figtree', sans-serif;
   --theme-font-heading: 'Figtree', sans-serif;
+
+  --theme-font-size-base: 1rem;
   --theme-line-height-body: 1.5;
-  --theme-fonst-size-body: 20px;
-  --theme-font-size-heading: 72px;
-  --theme-font-size-subheading: 32px;
+  --theme-line-height-heading: 1.1;
+  --theme-color-text: #000000;
 }
