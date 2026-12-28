@@ -1,10 +1,10 @@
 <?php
-$image_id = get_sub_field('intro-image');
+$image_id = get_sub_field('intro_image');
 ?>
 
 <div class="intro-image row align-items-center g-4">
 
- <div class="col-12 col-lg-6">
+ <div class="col-12">
 
  <?php if ($image_id): ?>
 
