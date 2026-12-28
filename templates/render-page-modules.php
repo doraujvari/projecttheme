@@ -86,6 +86,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'intro_image':
       get_template_part('template-parts/flex/layout', 'intro-image'); break;
+
+    case 'log_in':
+      get_template_part('template-parts/flex/layout', 'log-in'); break;
   }
 
   if (function_exists('section_close')) {
