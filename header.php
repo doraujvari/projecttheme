@@ -12,10 +12,7 @@
 <div id="page" class="site">
 
   <header id="masthead" class="site-header">
-    <div class="site-branding">
-      <?php get_template_part( 'template-parts/components/logo' ); ?>
-
-    </div><!-- .site-branding -->
+    <!-- .site-branding -->
 
     <nav id="site-navigation" class="main-navigation">
         <button

@@ -138,16 +138,14 @@
 /*** Intro Image ***/
 
 .intro-image__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  
+}
 
-  width: 1319px;
-  height: 875px;
-
-  aspect-ratio: 4/3;
-
- object-fit: cover;
-
- border-radius: 0rem;
-
+.intro-image picture {
+  display: block;
 }
 
 /*** Rows to be filled ***/

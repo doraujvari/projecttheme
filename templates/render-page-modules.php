@@ -10,7 +10,7 @@ if (!function_exists('have_rows') || !have_rows('page_modules')) {
 
 while (have_rows('page_modules')) : the_row();
 
-  // Section-Optionen 
+    // Section-Optionen
   $opts = [
     'name'       => get_row_layout(),
     'container'  => get_sub_field('container') ?: 'container-lg',
@@ -19,6 +19,12 @@ while (have_rows('page_modules')) : the_row();
     'id'         => get_sub_field('id-anchor') ?: '',
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
   ];
+
+  // The intro image always goes edge to edge, with no container and no padding
+  if (get_row_layout() === 'intro_image') {
+    $opts['container'] = 'none';
+    $opts['padding_y'] = 'py-0';
+  }
 
   // Öffne Section-Hülle nur, wenn Helper existieren – sonst simple Wrapper
   if (function_exists('section_open')) {

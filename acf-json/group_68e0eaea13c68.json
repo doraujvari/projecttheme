@@ -135,7 +135,7 @@
                 "id": ""
             },
             "choices": {
-                "0": "kein Abstand",
+                "py-0": "kein Abstand",
                 "py-2": "kleiner Abstand",
                 "py-5": "normaler Abstand",
                 "py-6": "großer Abstand"
@@ -180,5 +180,5 @@
             "json"
         ]
     },
-    "modified": 1798473163
+    "modified": 1798621225
 }

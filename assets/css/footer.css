@@ -2,24 +2,120 @@
  * Footer
  */
 footer {
-  background-color: #FFFFFF;
-  display: flex;
+  position: relative;          /* the deco lines are placed relative to the footer */
+  background-color: #ffffff;
   color: #000000;
+  clip-path: inset(-1000px 0 0 0);
+  min-height: 380px;           /* room for the lines */
 }
 
+footer a {
+  color: #000000;
+  text-decoration: none;
+}
+
+/* ---------- Deco lines ---------- */
+.footer-deco {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;        /* links underneath stay clickable */
+  z-index: 0;
+}
+
+.footer-deco img {
+  position: absolute;
+  height: auto;
+  max-width: none;
+}
+
+.footer-deco__left {
+  left: -115px;                /* partly outside the page, like in Figma */
+  bottom: -60px;
+  width: 421px;
+}
+
+.footer-deco__right {
+  right: -142px;
+  bottom: -100px;
+  width: 452px;
+}
+
+/* ---------- Content (menu, icons, text) ---------- */
 footer .footer-content {
+  position: relative;
+  z-index: 1;                  /* above the lines */
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 4rem 0 4rem;
   flex-direction: column;
-  gap: 2rem;
+  align-items: center;
+  gap: 22px;
+  padding: 8rem 0 3rem;
 }
 
-@media (min-width: 767px) {
-  footer .footer-content{
-    flex-direction: row;
-    padding: 4rem 0 6rem;
-    gap: 0;
+#menu-footer {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+}
+
+#menu-footer .current-menu-item a {
+  color: var(--theme-color-primary);   /* current page in red, like in Figma */
+}
+
+/* ---------- Social icons ---------- */
+.footer-socials {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 183px;
+  height: 43px;
+}
+
+.footer-socials img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.footer-socials a {
+  position: relative;          /* each link covers one third of the image */
+  display: block;
+  border-radius: 8px;
+}
+
+.footer-socials a:hover {
+  background: rgba(255, 55, 20, 0.08);
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 767px) {
+  footer {
+    min-height: 360px;
+  }
+
+  .footer-deco__left {
+    left: -93px;
+    width: 300px;
+    bottom: -31px;
+  }
+
+  .footer-deco__right {
+    right: -91px;
+    width: 217px;
+    bottom: -30px;
+  }
+
+  #menu-footer {
+    gap: 18px;
+    font-size: 18px;
+  }
+
+  .footer-socials {
+    width: 147px;
+    height: 35px;
   }
 }

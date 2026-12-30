@@ -1605,6 +1605,34 @@
                             "mime_types": "",
                             "allow_in_bindings": 0,
                             "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_6b34cb8e8f4c3",
+                            "label": "Intro Image Mobile",
+                            "name": "intro_image_mobile",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "allow_in_bindings": 0,
+                            "preview_size": "medium"
                         }
                     ],
                     "min": "",
@@ -1676,6 +1704,27 @@
                             "preview_size": "medium"
                         },
                         {
+                            "key": "field_6b329b394b224",
+                            "label": "text",
+                            "name": "text",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
                             "key": "field_6b32999a1a018",
                             "label": "Log in",
                             "name": "log_in",
@@ -1697,24 +1746,6 @@
                             "button_after": "",
                             "button_ajax": 0,
                             "allow_in_bindings": 0
-                        },
-                        {
-                            "key": "field_6b329b394b224",
-                            "label": "text",
-                            "name": "text",
-                            "aria-label": "",
-                            "type": "url",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "Ha még nincs fiókod, regisztrálj itt.",
-                            "allow_in_bindings": 0,
-                            "placeholder": ""
                         }
                     ],
                     "min": "",
@@ -1770,5 +1801,5 @@
             "json"
         ]
     },
-    "modified": 1798478684
+    "modified": 1798622135
 }
