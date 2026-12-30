@@ -76,65 +76,6 @@
 }
 
 
-/*** Text zweispaltig mit Titel ***/
-
-.text-zweispaltig-mit-titel__title_left {
-  font-size: 1.5rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-
- width: 50%;
-
- aspect-ratio: 4 / 3;
-
- object-fit: cover;
-
- border-radius: 1rem;
-
-}
-.text-zweispaltig-mit-titel__text_left{
-
- margin-bottom: 0.5rem;
-
- color: var(--theme-color-text);
-
- font-size: 0.875rem;
-
- font-weight: 400;
-
- letter-spacing: 0.08em;
-
-}
-
-.text-zweispaltig-mit-titel__title_right {
-  font-size: 1.5rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-
- width: 50%;
-
- aspect-ratio: 4 / 3;
-
- object-fit: cover;
-
- border-radius: 1rem;
-
-}
-
-.text-zweispaltig-mit-titel__text_right {
-
- margin-bottom: 0.5rem;
-
- color: var(--theme-color-text);
-
- font-size: 0.875rem;
-
- font-weight: 400;
-
- letter-spacing: 0.08em;
-
-}
-
 /*** Intro Image ***/
 
 .intro-image__image {

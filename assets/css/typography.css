@@ -35,7 +35,7 @@ a:active {
 @font-face {
   font-display: swap;
   font-family: 'Figtree';
-  src: url('../fonts/figtree-v9-latin-regular.woff2') format('woff2');
+  src: url('fonts/figtree-v9-latin-regular.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
 }
@@ -43,7 +43,7 @@ a:active {
 @font-face {
   font-display: swap;
   font-family: 'Figtree';
-  src: url('../fonts/figtree-400.woff') format('woff');
+  src: url('fonts/figtree-400.woff') format('woff');
   font-weight: 400;
   font-style: normal;
 }
@@ -51,15 +51,15 @@ a:active {
 @font-face {
   font-display: swap;
   font-family: 'Figtree';
-  src: url('../fonts/figtree-500.woff') format('woff');
+  src: url('fonts/figtree-500.woff') format('woff');
   font-weight: 500;
   font-style: normal;
 }
 
 @font-face {
   font-display: swap;
-  font-family: 'Figtree:Bold';
-  src: url('../fonts/figtree-700.woff') format('woff');
+  font-family: 'Figtree';
+  src: url('fonts/figtree-700.woff') format('woff');
   font-weight: 700;
   font-style: normal;
 }
@@ -67,7 +67,7 @@ a:active {
 @font-face {
   font-display: swap;
   font-family: 'Figtree';
-  src: url('../fonts/figtree-v9-latin-300.woff2') format('woff2');
+  src: url('fonts/figtree-v9-latin-300.woff2') format('woff2');
   font-weight: 300;
   font-style: normal;
 }
@@ -75,15 +75,15 @@ a:active {
 @font-face {
   font-display: swap;
   font-family: 'Figtree';
-  src: url('../fonts/figtree-v9-latin-800.woff2') format('woff2');
+  src: url('fonts/figtree-v9-latin-800.woff2') format('woff2');
   font-weight: 800;
   font-style: normal;
 }
 
 @font-face {
   font-display: swap;
-  font-family: 'Figtree:Black';
-  src: url('../fonts/figtree-v9-latin-900.woff2') format('woff2');
+  font-family: 'Figtree';
+  src: url('fonts/figtree-v9-latin-900.woff2') format('woff2');
   font-weight: 900;
   font-style: normal;
 }
@@ -97,4 +97,11 @@ h6 {
   font-family: var(--theme-font-heading);
   line-height: var(--theme-line-height-heading);
   font-weight: 700;
+}
+
+body {
+  font-family: var(--theme-font-body);
+  font-size: 20px;
+  line-height: 1.54;
+  color: #000;
 }

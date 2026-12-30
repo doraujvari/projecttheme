@@ -5,3 +5,68 @@
  */
 
  .py-6 { padding-top: 6rem !important; padding-bottom: 6rem !important; }
+
+ /* ---------- Home: SIMK intro ---------- */
+.intro .intro-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 13px;
+}
+
+.intro .intro-text {
+  font-size: 20px;
+  line-height: 1.54;
+  max-width: 334px;           /* narrow column like in Figma */
+}
+
+.intro img.intro-image {
+  width: 100%;
+  aspect-ratio: 732 / 412;    /* landscape like in Figma */
+  object-fit: cover;
+  border-radius: 0 !important; /* removes Bootstrap's rounded-3 */
+  box-shadow: 0 0 0 1px rgba(0,0,0,.2), 0 2px 6px rgba(0,0,0,.1);
+}
+
+/* ---------- Kapcsolat block ---------- */
+.project-highlight h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 11px;
+}
+
+.project-highlight__text p {
+  font-size: 20px;
+  line-height: 36px;
+  margin-bottom: 11px;
+}
+
+ /* ---------- Rólunk: Text ---------- */
+
+/* Two columns, 836px wide in total, with 83px gap (values from Figma) */
+.text-zweispaltig-mit-titel {
+  --bs-gutter-x: 83px;          /* Bootstrap's column gap */
+  max-width: calc(836px + 83px);
+  margin-left: auto;            /* centred on the page */
+  margin-right: auto;
+}
+
+.text-zweispaltig-mit-titel__title_left,
+.text-zweispaltig-mit-titel__title_right {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 44px;
+  text-align: center;
+}
+
+.text-zweispaltig-mit-titel__text_left,
+.text-zweispaltig-mit-titel__text_right {
+  font-size: 20px;
+  line-height: 1.54;
+  text-align: center;
+}
+
+/* 66px between the two text modules, like in Figma */
+.text_zweispaltig_mit_titel.section {
+  padding-top: 33px !important;
+  padding-bottom: 33px !important;
+}
